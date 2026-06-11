@@ -1,0 +1,23 @@
+{
+  "name": "@pt-act/chain-testnet",
+  "version": "0.1.0",
+  "description": "Launchward chain-module template: the minimum viable Bronze module (MCP over stdio). Fork this repo to build a third-party chain module — no Launchward fork or recompile required (AC-8).",
+  "license": "MIT",
+  "type": "module",
+  "bin": {
+    "launchward-chain-testnet": "index.js"
+  },
+  "files": [
+    "index.js"
+  ],
+  "engines": {
+    "node": ">=20"
+  },
+  "scripts": {
+    "test": "node --test test/*.test.mjs"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.12.0",
+    "zod": "^3.24.0"
+  }
+}
